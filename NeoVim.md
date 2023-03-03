@@ -2,7 +2,7 @@
 
 ## Config
 
-[NeoVim config](https://github.com/andrewmustea/dotfiles/tree/master/nvim)
+[nvim config](https://github.com/andrewmustea/dotfiles/tree/master/nvim)
 
 ## Cursor Movement
 
@@ -260,10 +260,10 @@ d$   - cut to the end of the line
 ### Paste (put)
 
 ```text
-p - put clipboard contents after cursor
-P - put clipboard contents before cursor
-["x]p - put the contents of register {x} after cursor
-["x]P - put the contents of register {x} before cursor
+p      - put clipboard contents after cursor
+P      - put clipboard contents before cursor
+["x]p  - put the contents of register {x} after cursor
+["x]P  - put the contents of register {x} before cursor
 ["x]gp - same as `p` but leave the cursor at the end of the new text
 ["x]gP - same as `P` but leave the cursor at the end of the new text
 ```
